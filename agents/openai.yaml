@@ -1,0 +1,4 @@
+interface:
+  display_name: "Budget"
+  short_description: "Generate State Grid-style project budget tables and basis notes."
+  default_prompt: "Use $budget to prepare a compliant project budget table with measurement basis."
